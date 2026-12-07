@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://github.com/camilo-rojo/research/al-folio/sitemap.xml
+Sitemap: https://cumbiaforpalestine.net/al-folio/sitemap.xml
